@@ -1,0 +1,21 @@
+# --- Python ---
+__pycache__/
+*.pyc
+
+# --- Ficheiros gerados pelo ply ---
+parser.out
+parsetab.py
+lextab.py
+
+# --- Ambientes virtuais e editor ---
+.venv/
+venv/
+.vscode/
+.idea/
+.DS_Store
+
+# --- Lexer PROVISORIO (so meu, nao subir; o definitivo vem do meu amigo) ---
+# Quando o amigo entregar o lexico.py dele, APAGAR esta linha.
+src/lexico_provisorio.py
+aulas
+
